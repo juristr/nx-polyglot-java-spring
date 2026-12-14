@@ -1,6 +1,7 @@
 {
   "compilerOptions": {
     "composite": true,
+    "forceConsistentCasingInFileNames": true,
     "declarationMap": true,
     "emitDeclarationOnly": true,
     "importHelpers": true,
